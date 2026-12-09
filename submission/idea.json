@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 sua duoc logic chia batch co ban nhung bo sot rang buoc tu issue.md cua dev (dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf): giu batch cuoi thieu phan tu va tu choi dau vao rong hoac size <= 0.",
+  "lesson": "When chunking items into batches, keep the final partial batch and reject empty input or nonpositive size with ValueError.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 12.5,
+  "predicted_token_change_pct": 7.0
 }
